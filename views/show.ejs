@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Viewer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body
+    class="bg-gradient-to-br from-zinc-900 via-zinc-800 to-zinc-900 min-h-screen flex items-center justify-center text-white">
+    <div class="w-full max-w-4xl mx-auto p-6">
+        <!-- Back Button -->
+        <a href="/"
+            class="text-blue-400 hover:text-blue-300 transition-colors duration-200 mb-6 inline-flex items-center gap-2">
+            ← Back to Home
+        </a>
+
+        <!-- Card -->
+        <div class="bg-zinc-950/70 backdrop-blur-xl rounded-2xl shadow-2xl border border-zinc-800 p-8">
+            <h1 class="text-4xl font-bold tracking-tight mb-6 text-blue-300">
+                <%= filename %>
+            </h1>
+            <div class="bg-zinc-900/60 p-6 rounded-xl border border-zinc-800 overflow-x-auto">
+                <pre class="whitespace-pre-wrap font-mono text-sm text-zinc-300 leading-relaxed"><%= filedata %></pre>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

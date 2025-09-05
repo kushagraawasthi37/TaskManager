@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Filename</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body
+    class="bg-gradient-to-br from-zinc-900 via-zinc-800 to-zinc-900 min-h-screen flex items-center justify-center text-white">
+    <div class="w-full max-w-lg p-8">
+
+        <!-- Back Link -->
+        <a href="/"
+            class="text-blue-400 hover:text-blue-300 transition-colors duration-200 mb-6 inline-flex items-center gap-2">
+            ← Go Back to Home
+        </a>
+
+        <!-- Form Card -->
+        <div class="bg-zinc-950/70 backdrop-blur-xl rounded-2xl shadow-2xl border border-zinc-800 p-8">
+            <h1 class="text-3xl font-bold tracking-tight mb-6 text-yellow-400">✏️ Edit File Name</h1>
+
+            <form action="/edit" method="post" class="space-y-5">
+
+                <!-- Previous Name -->
+                <div>
+                    <label class="block text-sm text-zinc-400 mb-1">Previous Name</label>
+                    <input type="text" name="prevName" value="<%= prevname %>" readonly
+                        class="w-full px-5 py-3 bg-zinc-800 border border-zinc-700 rounded-xl text-zinc-400 cursor-not-allowed outline-none">
+                </div>
+
+                <!-- New Name -->
+                <div>
+                    <label class="block text-sm text-zinc-400 mb-1">New Name</label>
+                    <input type="text" name="newName" placeholder="Enter new name..."
+                        class="w-full px-5 py-3 bg-zinc-800 border border-zinc-700 rounded-xl focus:border-yellow-500 focus:ring-2 focus:ring-yellow-500 outline-none transition">
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit"
+                    class="w-full bg-yellow-600 hover:bg-yellow-500 transition text-white font-semibold px-5 py-3 rounded-xl shadow-md">
+                    ✅ Update Name
+                </button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
